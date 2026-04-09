@@ -1,0 +1,140 @@
+body{
+    /* background-color: #17202afc; */
+    background-color: #4F4557;
+}
+
+html{
+    font-size: 62.5%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p,a,li,input{
+    font-size:1.6rem;
+    letter-spacing: 0.12rem;
+    line-height: 1.5;
+    color: #fff;
+    
+}
+
+button{
+    padding: 0.8rem 3.2rem;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    border: 1px solid gray;
+    box-shadow: 2px 2px 5px rgb(62, 62, 62);
+    font-size: 15px;
+    transition: all 0.5s ease;
+    margin-left: 5.5rem;
+}
+
+.main-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.section-post{
+    width: 90%;
+    color: black;
+
+    & ol {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 3.2rem;
+        color: black;
+        /* border: 1px solid white; */
+
+        & li{
+            /* background-color: #212f3c; */
+            background-color: #393646;
+            /* color: black; */
+            padding: 1.6rem;
+            border-radius: 0.3rem;
+            list-style-position: inside;
+            border-left: 0.2rem solid #fff;
+
+        }
+
+        & .btn-delete{
+            background-color: rgba(247, 48, 48, 0.782);
+            border: 1px solid black;
+
+
+            &:hover{
+                color: #fff;
+                border: 1px solid #fff;
+            }
+
+        }
+
+
+    }
+}
+
+
+.section-form{
+    padding: 1.6rem;
+    background-color: #393646;
+    border-radius: 0.6rem;
+    margin: 3.2rem;
+    
+
+    form{
+        display: flex;
+        gap: 1.2rem;
+
+
+        & button{
+            padding: 6px 30px;
+            margin-bottom: 2px;
+            font-weight: 600;
+
+            &:hover{
+                box-shadow: 1px 1px 10px rgba(128, 128, 128, 0.519);
+                /* box-shadow: 1px 1px 10px #06111c; */
+                background-color: rgba(0, 0, 0, 0.078);
+                color: #fff;
+            }
+
+            
+        }
+
+
+
+    }
+
+    & input{
+        width: 24rem;
+        /* color: #6D5D6E; */
+        
+        background-color: #4F4557;
+        border: 0.1rem solid gray;
+        outline: none;
+        border-radius: 0.3rem;
+        padding: 0.8rem 1.2rem;
+    }
+
+    
+}
+
+
+@media screen and(max-width:980px) {
+
+    .section-post ol{
+        grid-template-columns: repeat(2,1fr);
+    }
+    
+}
+
+@media screen and  (max-width: 720px){
+
+    .section-post ol{
+        grid-template-columns: repeat(1,1fr);
+    }
+
+}
+    
